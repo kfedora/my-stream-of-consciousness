@@ -1,0 +1,23 @@
+11:40:55
+
+12-28 06:37:23.026 I App: My Slots 2026.12.27.1458 (29973058) starting
+12-28 06:37:23.195 I SpinStore: Creating the spin database
+12-28 06:37:23.287 I SpinStore: Loaded totals for 0 spins in 204 ms
+12-28 06:37:23.879 I Sound: Sounds ready in 809 ms
+12-28 06:37:36.743 I Share: Sharing is on, with the default server
+12-28 06:37:36.746 I Share: Sync starts (ROUTINE)
+12-28 06:37:37.276 I ServerFinder: GitHub names https://wood-storage-porter-consulting.trycloudflare.com (before: none)
+12-28 06:37:37.631 I BridgeClient: GET /bridge/v1: 200, sent 0, got 1339 bytes in 344 ms
+12-28 06:37:37.642 I ServerFinder: The server is now at https://wood-storage-porter-consulting.trycloudflare.com (was unknown)
+12-28 06:37:38.261 I BridgeClient: GET /bridge/v1/myslots/spins/records?limit=50: 200, sent 0, got 3773737 bytes in 613 ms
+12-28 06:37:38.442 I ShareSync: New channel life 487a00d0-1f97-4168-8bcb-09a8b3011158 (before: none, reset false); every spin counts as unsent
+12-28 06:37:42.903 I BridgeClient: GET /bridge/v1/myslots/spins/records?limit=50&after=487a00d01f9741688bcb09a8b3011158.50: 200, sent 0, got 3797966 bytes in 572 ms
+12-28 06:37:47.294 I BridgeClient: GET /bridge/v1/myslots/spins/records?limit=50&after=487a00d01f9741688bcb09a8b3011158.100: 200, sent 0, got 3748874 bytes in 490 ms
+12-28 06:37:51.359 I BridgeClient: GET /bridge/v1/myslots/spins/records?limit=50&after=487a00d01f9741688bcb09a8b3011158.150: 200, sent 0, got 2802718 bytes in 404 ms
+12-28 06:37:55.330 I BridgeClient: GET /bridge/v1/myslots/spins/records?limit=50&after=487a00d01f9741688bcb09a8b3011158.200: 200, sent 0, got 321750 bytes in 198 ms
+12-28 06:37:56.484 I BridgeClient: GET /bridge/v1/myslots/spins/records?limit=100&after=487a00d01f9741688bcb09a8b3011158.250: 200, sent 0, got 644186 bytes in 254 ms
+12-28 06:37:57.997 I BridgeClient: GET /bridge/v1/myslots/spins/records?limit=200&after=487a00d01f9741688bcb09a8b3011158.350: 200, sent 0, got 2385623 bytes in 391 ms
+12-28 06:38:00.624 I ShareSync: Synced with https://wood-storage-porter-consulting.trycloudflare.com: sent 0 spins, read 1147930
+12-28 06:38:00.627 I Share: Sync done in 23882 ms
+12-28 06:38:09.941 I SpinStore: Read 0 spins for export in 3 ms
+12-28 06:38:09.966 I Backup: Export of 0 spins is 25 characters
